@@ -24,5 +24,6 @@ disabled_hosts:
   - coinmarketcap.com
   - downloads.nordcdn.com
   - pkgs.tailscale.com
+  - pull.ticktick.com
   - update.googleapis.com
   - yle.fi
